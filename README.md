@@ -47,7 +47,7 @@ Each app includes the following routes:
 - `/signin` - Sign in page
 - `/signup` - Sign up page
 - `/dashboard` - Dashboard page
-- `/` - Redirects to `/signin`
+- `/` - Redirects to Default Page
 
 ## Notes
 
